@@ -243,6 +243,13 @@ For when you want the numbers, not the integration:
   research datasets for Europe. Excellent, but no longer updated past 2020.
 - **[Energy-Charts](https://www.energy-charts.info)** — Fraunhofer ISE, public
   API, strong on generation mix and long history.
+- **[Open Energy Data](https://open-energy-data.com/)** — day-ahead prices for
+  about 50 bidding zones since 2023 (15-minute where the market has it),
+  negative price hours, generation by technology, cross-border flows,
+  FCR/aFRR/mFRR and imbalance prices, built on ENTSO-E and TSO data.
+  *Access:* free, no registration, Excel download per chart; no API.
+  *Traps:* all prices are converted to EUR; GB and Turkey come from NESO and
+  EPİAŞ, not ENTSO-E.
 
 ## Libraries
 
